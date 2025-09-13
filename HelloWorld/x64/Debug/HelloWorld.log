@@ -1,0 +1,4 @@
+﻿  HelloWorld.cpp
+C:\development\cppProjects\HelloWorld\HelloWorld.cpp(6,27): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\development\cppProjects\HelloWorld\HelloWorld.cpp(38,1): warning C4715: triangle: значение возвращается не при всех путях выполнения
+  HelloWorld.vcxproj -> C:\development\cppProjects\HelloWorld\x64\Debug\HelloWorld.exe
